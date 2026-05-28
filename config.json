@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "databasepalidate",
+        "uuid": 28087740,
+        "checksum": "e0fqfj"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
